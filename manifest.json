@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Evde PT — Kişisel Antrenman Merkezi",
+  "short_name": "Evde PT",
+  "description": "Üst vücut odaklı, bel ve skolyoz dostu, ADHD iki vitesli kişisel ev antrenman uygulaması.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EFF3F1",
+  "theme_color": "#141E1A",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
